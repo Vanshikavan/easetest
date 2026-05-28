@@ -1,1 +1,5 @@
 initial improvements
+
+
+
+conversation memory support in progress
